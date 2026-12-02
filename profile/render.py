@@ -44,68 +44,67 @@ HEAT_SCALE = ["#1C1E22", "#2E4429", "#4C7A38", "#8FD694", "#FFD45C", "#FF8A3D"]
 
 # Configurable user profile defaults (replace with your details)
 USER_CONFIG: dict[str, Any] = {
-    "username": os.environ.get("GITHUB_USERNAME", "daniyal-mustafa"),
-    "name": "Daniyal Mustafa",
+    "username": os.environ.get("GITHUB_USERNAME", "DaniyalRajput599"),
+    "name": "Daniyal Rajput",
     "roles": [
-        "DAE CIT Student & Web Developer",
-        "Frontend & WordPress Builder",
-        "UI/UX & Visual Poster Crafter",
-        "Systems & Problem Solver",
+        "Student at GCT Bhakkar | Muslim Kot",
+        "Startup Builder (0 Experience -> Building Daily)",
+        "MERN & Web Developer (React · Node · MongoDB)",
+        "UI/UX & Figma Designer",
     ],
-    "location": "Muslim Kot, Pakistan",
-    "college": "DAE Computer Information Technology (2024-2026)",
-    "learning": "Modern Web Grids, Full-Stack Apps & System Architecture",
+    "location": "Muslim Kot, Bhakkar",
+    "college": "GCT Bhakkar",
+    "learning": "MERN Stack, Databases (MongoDB & MySQL) & UI/UX Design",
     "top_skills": [
-        "python", "javascript", "typescript", "react", "html5", "css3",
-        "nodedotjs", "git", "docker", "linux", "wordpress", "jquery",
+        "html5", "css3", "javascript", "react", "nodedotjs", "express",
+        "mongodb", "mysql", "figma", "jquery", "wordpress", "git",
     ],
     "projects": [
         {
-            "name": "portfolio-grid-v2",
+            "name": "GCT_Bhakkar_Website",
             "color": TANGERINE,
-            "desc": "Responsive personal portfolio engineered with CSS Grid, Flexbox, and interactive motion cards.",
-            "lang": "TypeScript",
-            "tech": ["typescript", "react", "css3"],
-        },
-        {
-            "name": "wp-theme-kit",
-            "color": BLUSH,
-            "desc": "Modular WordPress starter theme with clean custom fields, fast assets, and jQuery helpers.",
+            "desc": "Web project built for GCT Bhakkar with clean structure and responsive UI.",
             "lang": "JavaScript",
-            "tech": ["wordpress", "javascript", "jquery"],
+            "tech": ["html5", "css3", "javascript"],
         },
         {
-            "name": "svg-card-engine",
+            "name": "My-portfolio",
+            "color": BLUSH,
+            "desc": "Personal developer portfolio showcasing web projects, UI/UX work, and skills.",
+            "lang": "React",
+            "tech": ["react", "css3", "figma"],
+        },
+        {
+            "name": "mern-api-starter",
             "color": SAGE,
-            "desc": "Automated GitHub profile SVG renderer with font subsetting, SMIL motion, and CI workflows.",
-            "lang": "Python",
-            "tech": ["python", "git", "docker"],
+            "desc": "Backend and full-stack setup using Node.js, Express, MongoDB, and Postman.",
+            "lang": "JavaScript",
+            "tech": ["nodedotjs", "express", "mongodb"],
         },
         {
-            "name": "algo-notes-lab",
+            "name": "ui-ux-grid-kit",
             "color": BUTTER,
-            "desc": "Structured problem-solving notes and implementations covering data structures and core patterns.",
-            "lang": "Python",
-            "tech": ["python", "linux", "html5"],
+            "desc": "Interface layouts, design components, and database schemas in MySQL.",
+            "lang": "CSS",
+            "tech": ["figma", "mysql", "html5"],
         },
     ],
     "cp_stats": [
-        {"platform": "LeetCode", "slug": "leetcode", "color": TANGERINE, "count": 245, "goal": 400, "subtitle": "Problems Solved"},
-        {"platform": "CodeChef", "slug": "codechef", "color": BLUSH, "count": 1480, "goal": 2000, "subtitle": "Rating Points"},
-        {"platform": "GeeksforGeeks", "slug": "geeksforgeeks", "color": SAGE, "count": 190, "goal": 300, "subtitle": "Practice Score"},
-        {"platform": "HackerRank", "slug": "hackerrank", "color": BUTTER, "count": 120, "goal": 200, "subtitle": "Challenges & Badges"},
+        {"platform": "GitHub", "slug": "github", "color": TANGERINE, "count": 28, "goal": 50, "subtitle": "Public & Active Repos"},
+        {"platform": "MERN Stack", "slug": "react", "color": BLUSH, "count": 4, "goal": 4, "subtitle": "Mongo·Express·React·Node"},
+        {"platform": "Databases", "slug": "mongodb", "color": SAGE, "count": 2, "goal": 2, "subtitle": "MongoDB & MySQL"},
+        {"platform": "Design & QA", "slug": "figma", "color": BUTTER, "count": 3, "goal": 4, "subtitle": "UI/UX · Figma · Postman"},
     ],
     "links": [
-        {"label": "Email", "slug": "gmail", "color": TANGERINE, "url": "mailto:hello@example.com"},
-        {"label": "LinkedIn", "slug": "linkedin", "color": SAGE, "url": "https://linkedin.com/in/example"},
-        {"label": "GitHub", "slug": "github", "color": BUTTER, "url": "https://github.com/daniyal-mustafa"},
-        {"label": "LeetCode", "slug": "leetcode", "color": BLUSH, "url": "https://leetcode.com/u/example"},
-        {"label": "CodeChef", "slug": "codechef", "color": TANGERINE, "url": "https://www.codechef.com/users/example"},
-        {"label": "GFG", "slug": "geeksforgeeks", "color": SAGE, "url": "https://www.geeksforgeeks.org/user/example"},
-        {"label": "HackerRank", "slug": "hackerrank", "color": BUTTER, "url": "https://www.hackerrank.com/example"},
+        {"label": "GitHub", "slug": "github", "color": TANGERINE, "url": "https://github.com/DaniyalRajput599"},
+        {"label": "Email", "slug": "gmail", "color": SAGE, "url": "mailto:danyalr733@gmail.com"},
+        {"label": "TikTok", "slug": "tiktok", "color": BUTTER, "url": "https://tiktok.com/@ranadani599"},
+        {"label": "Instagram", "slug": "instagram", "color": BLUSH, "url": "https://www.instagram.com/ranadanyal601?igsh=MTVzM3VxN281eHg2MA=="},
+        {"label": "GCT Repo", "slug": "html5", "color": TANGERINE, "url": "https://github.com/DaniyalRajput599/GCT_Bhakkar_Website"},
+        {"label": "Portfolio", "slug": "react", "color": SAGE, "url": "https://github.com/DaniyalRajput599/My-portfolio"},
+        {"label": "Figma", "slug": "figma", "color": BUTTER, "url": "https://github.com/DaniyalRajput599"},
     ],
 }
-
 
 def esc(value: Any) -> str:
     """Escape '&', '<', '>', and quotes for safe XML/SVG output."""
@@ -619,11 +618,11 @@ def render_all() -> None:
 
     # 2. ABOUT AS A CHAT APP (1280x560, 22s loop, 8 alternating bubbles after typing dots)
     qa_pairs = [
-        ("Who are you and what are you studying?", f"I'm {cfg['name']}, pursuing DAE CIT in {cfg['location']}."),
-        ("What do you enjoy building most?", "Clean web interfaces, layout systems, and playful animated tooling."),
-        ("How do you approach UI and design?", "Warm tactile palettes, clear visual hierarchy, and smooth motion."),
-        ("What's in your daily dev toolkit?", "Python, TypeScript, React, Git, Linux, and WordPress."),
-    ]
+    ("Who are you and where are you from?", "I'm Daniyal Rajput (@DaniyalRajput599) from Muslim Kot, Bhakkar."),
+    ("Where do you study and what's your journey?", "Student at GCT Bhakkar — startup journey from 0 experience, building daily."),
+    ("What stack and databases do you work with?", "HTML, CSS, JS, React, Node, Express, MongoDB, MySQL, jQuery, WordPress."),
+    ("Which tools and featured repos stand out?", "Figma UI/UX, Postman, VS Code, Git — featured: GCT_Bhakkar_Website & My-portfolio."),
+]
     bubbles_svg = []
     y_cursor = 96
     for idx, (q, a) in enumerate(qa_pairs):
