@@ -22,7 +22,7 @@
   <rect x="1" y="1" width="1278" height="258" rx="18" ry="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
   
       <!-- Total contributions -->
-      <text x="213" y="85" text-anchor="middle" class="sk-num">29</text>
+      <text x="213" y="85" text-anchor="middle" class="sk-num">32</text>
       <text x="213" y="118" text-anchor="middle" class="sk-mono" font-size="14" fill="#8FD694">Total Contributions</text>
       <text x="213" y="144" text-anchor="middle" class="sk-mono" font-size="12" fill="#A29C94">Past 12 Months</text>
 
@@ -35,7 +35,7 @@
         <path d="M640 82 C652 96 655 108 647 119 C644 123 636 123 633 119 C625 108 628 96 640 82 Z" fill="#FFD45C"/>
         <path d="M640 94 C646 102 647 110 643 116 C641 118 639 118 637 116 C633 110 634 102 640 94 Z" fill="#FF8A3D"/>
       </g>
-      <text x="640" y="192" text-anchor="middle" class="sk-mono" font-size="14" font-weight="700" fill="#FF8A3D">0d Current Streak</text>
+      <text x="640" y="192" text-anchor="middle" class="sk-mono" font-size="14" font-weight="700" fill="#FF8A3D">2d Current Streak</text>
       <text x="640" y="216" text-anchor="middle" class="sk-mono" font-size="12" fill="#A29C94">Nov 19 – Dec 02, 2026</text>
 
       <line x1="853" y1="45" x2="853" y2="215" stroke="#26292E" stroke-width="1.5"/>
