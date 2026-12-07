@@ -33,16 +33,16 @@
       <line x1="36" y1="320" x2="355" y2="320" stroke="#26292E" stroke-width="1.5"/>
       
           <g>
-            <rect x="44" y="252" width="38" height="68" rx="4" fill="#FF8A3D" opacity="0.9"/>
-            <polygon points="44,252 54,244 92,244 82,252" fill="#F3EEE6" opacity="0.35"/>
-            <text x="63" y="238" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">26</text>
+            <rect x="44" y="251" width="38" height="69" rx="4" fill="#FF8A3D" opacity="0.9"/>
+            <polygon points="44,251 54,243 92,243 82,251" fill="#F3EEE6" opacity="0.35"/>
+            <text x="63" y="237" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">27</text>
             <text x="63" y="344" text-anchor="middle" class="st-mono" font-size="11" fill="#A29C94">Commits</text>
           </g>
         
           <g>
             <rect x="118" y="302" width="38" height="18" rx="4" fill="#FFD45C" opacity="0.9"/>
             <polygon points="118,302 128,294 166,294 156,302" fill="#F3EEE6" opacity="0.35"/>
-            <text x="137" y="288" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">1</text>
+            <text x="137" y="288" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">0</text>
             <text x="137" y="344" text-anchor="middle" class="st-mono" font-size="11" fill="#A29C94">PRs</text>
           </g>
         

@@ -41,7 +41,7 @@
       <line x1="853" y1="45" x2="853" y2="215" stroke="#26292E" stroke-width="1.5"/>
 
       <!-- Longest streak -->
-      <text x="1066" y="85" text-anchor="middle" class="sk-num">2</text>
+      <text x="1066" y="85" text-anchor="middle" class="sk-num">3</text>
       <text x="1066" y="118" text-anchor="middle" class="sk-mono" font-size="14" fill="#FFD45C">Longest Streak (Days)</text>
       <text x="1066" y="144" text-anchor="middle" class="sk-mono" font-size="12" fill="#A29C94">Feb 10 – Mar 19, 2026</text>
     
