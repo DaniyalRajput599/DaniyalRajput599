@@ -35,33 +35,33 @@
           <g transform="translate(345 95)">
             <circle cx="8" cy="10" r="6" fill="#FF8A3D"/>
             <text x="22" y="15" class="lg-mono" font-size="13" fill="#F3EEE6">HTML</text>
-            <text x="245" y="15" text-anchor="end" class="lg-mono" font-size="13" fill="#FF8A3D">62.8%</text>
+            <text x="245" y="15" text-anchor="end" class="lg-mono" font-size="13" fill="#FF8A3D">60.4%</text>
             <rect x="22" y="23" width="223" height="6" rx="3" fill="#1C1E22"/>
-            <rect x="22" y="23" width="131" height="6" rx="3" fill="#FF8A3D"/>
+            <rect x="22" y="23" width="126" height="6" rx="3" fill="#FF8A3D"/>
           </g>
         
           <g transform="translate(345 149)">
             <circle cx="8" cy="10" r="6" fill="#FFD45C"/>
-            <text x="22" y="15" class="lg-mono" font-size="13" fill="#F3EEE6">CSS</text>
-            <text x="245" y="15" text-anchor="end" class="lg-mono" font-size="13" fill="#FFD45C">16.3%</text>
+            <text x="22" y="15" class="lg-mono" font-size="13" fill="#F3EEE6">JavaScript</text>
+            <text x="245" y="15" text-anchor="end" class="lg-mono" font-size="13" fill="#FFD45C">17.9%</text>
             <rect x="22" y="23" width="223" height="6" rx="3" fill="#1C1E22"/>
-            <rect x="22" y="23" width="34" height="6" rx="3" fill="#FFD45C"/>
+            <rect x="22" y="23" width="37" height="6" rx="3" fill="#FFD45C"/>
           </g>
         
           <g transform="translate(345 203)">
             <circle cx="8" cy="10" r="6" fill="#8FD694"/>
-            <text x="22" y="15" class="lg-mono" font-size="13" fill="#F3EEE6">JavaScript</text>
-            <text x="245" y="15" text-anchor="end" class="lg-mono" font-size="13" fill="#8FD694">14.7%</text>
+            <text x="22" y="15" class="lg-mono" font-size="13" fill="#F3EEE6">CSS</text>
+            <text x="245" y="15" text-anchor="end" class="lg-mono" font-size="13" fill="#8FD694">15.7%</text>
             <rect x="22" y="23" width="223" height="6" rx="3" fill="#1C1E22"/>
-            <rect x="22" y="23" width="30" height="6" rx="3" fill="#8FD694"/>
+            <rect x="22" y="23" width="32" height="6" rx="3" fill="#8FD694"/>
           </g>
         
           <g transform="translate(345 257)">
             <circle cx="8" cy="10" r="6" fill="#FF9EB1"/>
             <text x="22" y="15" class="lg-mono" font-size="13" fill="#F3EEE6">Python</text>
-            <text x="245" y="15" text-anchor="end" class="lg-mono" font-size="13" fill="#FF9EB1">6.3%</text>
+            <text x="245" y="15" text-anchor="end" class="lg-mono" font-size="13" fill="#FF9EB1">6.1%</text>
             <rect x="22" y="23" width="223" height="6" rx="3" fill="#1C1E22"/>
-            <rect x="22" y="23" width="13" height="6" rx="3" fill="#FF9EB1"/>
+            <rect x="22" y="23" width="12" height="6" rx="3" fill="#FF9EB1"/>
           </g>
         
     
