@@ -22,7 +22,7 @@
   <rect x="1" y="1" width="1278" height="258" rx="18" ry="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
   
       <!-- Total contributions -->
-      <text x="213" y="85" text-anchor="middle" class="sk-num">37</text>
+      <text x="213" y="85" text-anchor="middle" class="sk-num">40</text>
       <text x="213" y="118" text-anchor="middle" class="sk-mono" font-size="14" fill="#8FD694">Total Contributions</text>
       <text x="213" y="144" text-anchor="middle" class="sk-mono" font-size="12" fill="#A29C94">Past 12 Months</text>
 
@@ -41,7 +41,7 @@
       <line x1="853" y1="45" x2="853" y2="215" stroke="#26292E" stroke-width="1.5"/>
 
       <!-- Longest streak -->
-      <text x="1066" y="85" text-anchor="middle" class="sk-num">5</text>
+      <text x="1066" y="85" text-anchor="middle" class="sk-num">6</text>
       <text x="1066" y="118" text-anchor="middle" class="sk-mono" font-size="14" fill="#FFD45C">Longest Streak (Days)</text>
       <text x="1066" y="144" text-anchor="middle" class="sk-mono" font-size="12" fill="#A29C94">Feb 10 – Mar 19, 2026</text>
     

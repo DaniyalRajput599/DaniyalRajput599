@@ -31,7 +31,7 @@
             <!-- 3D Pedestal -->
             <rect x="-36" y="168" width="72" height="34" rx="4" fill="#1A1D22" stroke="#26292E" stroke-width="1"/>
             <text x="0" y="183" text-anchor="middle" class="tr-mono" font-size="10" fill="#FF8A3D">BRONZE</text>
-            <text x="0" y="196" text-anchor="middle" class="tr-mono" font-size="10" fill="#F3EEE6">31</text>
+            <text x="0" y="196" text-anchor="middle" class="tr-mono" font-size="10" fill="#F3EEE6">34</text>
             <!-- Progress bar -->
             <rect x="-36" y="210" width="72" height="6" rx="3" fill="#1C1E22"/>
             <rect x="-36" y="210" width="4" height="6" rx="3" fill="#FF8A3D"/>
