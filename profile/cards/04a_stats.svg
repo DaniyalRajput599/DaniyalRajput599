@@ -33,9 +33,9 @@
       <line x1="36" y1="320" x2="355" y2="320" stroke="#26292E" stroke-width="1.5"/>
       
           <g>
-            <rect x="44" y="242" width="38" height="78" rx="4" fill="#FF8A3D" opacity="0.9"/>
-            <polygon points="44,242 54,234 92,234 82,242" fill="#F3EEE6" opacity="0.35"/>
-            <text x="63" y="228" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">42</text>
+            <rect x="44" y="241" width="38" height="79" rx="4" fill="#FF8A3D" opacity="0.9"/>
+            <polygon points="44,241 54,233 92,233 82,241" fill="#F3EEE6" opacity="0.35"/>
+            <text x="63" y="227" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">44</text>
             <text x="63" y="344" text-anchor="middle" class="st-mono" font-size="11" fill="#A29C94">Commits</text>
           </g>
         
@@ -47,9 +47,9 @@
           </g>
         
           <g>
-            <rect x="192" y="298" width="38" height="22" rx="4" fill="#8FD694" opacity="0.9"/>
-            <polygon points="192,298 202,290 240,290 230,298" fill="#F3EEE6" opacity="0.35"/>
-            <text x="211" y="284" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">2</text>
+            <rect x="192" y="287" width="38" height="33" rx="4" fill="#8FD694" opacity="0.9"/>
+            <polygon points="192,287 202,279 240,279 230,287" fill="#F3EEE6" opacity="0.35"/>
+            <text x="211" y="273" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">4</text>
             <text x="211" y="344" text-anchor="middle" class="st-mono" font-size="11" fill="#A29C94">Issues</text>
           </g>
         
