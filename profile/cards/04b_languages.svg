@@ -35,7 +35,7 @@
           <g transform="translate(345 95)">
             <circle cx="8" cy="10" r="6" fill="#FF8A3D"/>
             <text x="22" y="15" class="lg-mono" font-size="13" fill="#F3EEE6">HTML</text>
-            <text x="245" y="15" text-anchor="end" class="lg-mono" font-size="13" fill="#FF8A3D">60.4%</text>
+            <text x="245" y="15" text-anchor="end" class="lg-mono" font-size="13" fill="#FF8A3D">60.3%</text>
             <rect x="22" y="23" width="223" height="6" rx="3" fill="#1C1E22"/>
             <rect x="22" y="23" width="126" height="6" rx="3" fill="#FF8A3D"/>
           </g>
