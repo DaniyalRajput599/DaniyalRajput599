@@ -33,16 +33,16 @@
       <line x1="36" y1="320" x2="355" y2="320" stroke="#26292E" stroke-width="1.5"/>
       
           <g>
-            <rect x="44" y="236" width="38" height="84" rx="4" fill="#FF8A3D" opacity="0.9"/>
-            <polygon points="44,236 54,228 92,228 82,236" fill="#F3EEE6" opacity="0.35"/>
-            <text x="63" y="222" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">56</text>
+            <rect x="44" y="234" width="38" height="86" rx="4" fill="#FF8A3D" opacity="0.9"/>
+            <polygon points="44,234 54,226 92,226 82,234" fill="#F3EEE6" opacity="0.35"/>
+            <text x="63" y="220" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">63</text>
             <text x="63" y="344" text-anchor="middle" class="st-mono" font-size="11" fill="#A29C94">Commits</text>
           </g>
         
           <g>
             <rect x="118" y="302" width="38" height="18" rx="4" fill="#FFD45C" opacity="0.9"/>
             <polygon points="118,302 128,294 166,294 156,302" fill="#F3EEE6" opacity="0.35"/>
-            <text x="137" y="288" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">0</text>
+            <text x="137" y="288" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">1</text>
             <text x="137" y="344" text-anchor="middle" class="st-mono" font-size="11" fill="#A29C94">PRs</text>
           </g>
         
@@ -54,9 +54,9 @@
           </g>
         
           <g>
-            <rect x="266" y="302" width="38" height="18" rx="4" fill="#FF9EB1" opacity="0.9"/>
-            <polygon points="266,302 276,294 314,294 304,302" fill="#F3EEE6" opacity="0.35"/>
-            <text x="285" y="288" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">1</text>
+            <rect x="266" y="254" width="38" height="66" rx="4" fill="#FF9EB1" opacity="0.9"/>
+            <polygon points="266,254 276,246 314,246 304,254" fill="#F3EEE6" opacity="0.35"/>
+            <text x="285" y="240" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">23</text>
             <text x="285" y="344" text-anchor="middle" class="st-mono" font-size="11" fill="#A29C94">Stars</text>
           </g>
         
