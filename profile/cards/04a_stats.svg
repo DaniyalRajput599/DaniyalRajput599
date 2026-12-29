@@ -33,9 +33,9 @@
       <line x1="36" y1="320" x2="355" y2="320" stroke="#26292E" stroke-width="1.5"/>
       
           <g>
-            <rect x="44" y="222" width="38" height="98" rx="4" fill="#FF8A3D" opacity="0.9"/>
-            <polygon points="44,222 54,214 92,214 82,222" fill="#F3EEE6" opacity="0.35"/>
-            <text x="63" y="208" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">111</text>
+            <rect x="44" y="221" width="38" height="99" rx="4" fill="#FF8A3D" opacity="0.9"/>
+            <polygon points="44,221 54,213 92,213 82,221" fill="#F3EEE6" opacity="0.35"/>
+            <text x="63" y="207" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">115</text>
             <text x="63" y="344" text-anchor="middle" class="st-mono" font-size="11" fill="#A29C94">Commits</text>
           </g>
         
