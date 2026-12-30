@@ -35,14 +35,14 @@
           <g>
             <rect x="44" y="221" width="38" height="99" rx="4" fill="#FF8A3D" opacity="0.9"/>
             <polygon points="44,221 54,213 92,213 82,221" fill="#F3EEE6" opacity="0.35"/>
-            <text x="63" y="207" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">115</text>
+            <text x="63" y="207" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">118</text>
             <text x="63" y="344" text-anchor="middle" class="st-mono" font-size="11" fill="#A29C94">Commits</text>
           </g>
         
           <g>
-            <rect x="118" y="298" width="38" height="22" rx="4" fill="#FFD45C" opacity="0.9"/>
-            <polygon points="118,298 128,290 166,290 156,298" fill="#F3EEE6" opacity="0.35"/>
-            <text x="137" y="284" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">2</text>
+            <rect x="118" y="292" width="38" height="28" rx="4" fill="#FFD45C" opacity="0.9"/>
+            <polygon points="118,292 128,284 166,284 156,292" fill="#F3EEE6" opacity="0.35"/>
+            <text x="137" y="278" text-anchor="middle" class="st-mono" font-size="12" fill="#F3EEE6">3</text>
             <text x="137" y="344" text-anchor="middle" class="st-mono" font-size="11" fill="#A29C94">PRs</text>
           </g>
         
